@@ -1,4 +1,4 @@
-baseURL = "https://myxomatosis.xyz/"
+baseURL = "https://myxomatosis.xyz/blog/"
 publishDir = "docs"
 defaultContentLanguage = "es"
 enableEmoji = true
@@ -14,6 +14,10 @@ summaryLength = 30
 
 [taxonomies]
   tag = "tags"
+
+# los posts salen en /blog/<slug>/, sin el segmento de sección
+[permalinks]
+  temas = "/:slug/"
 
 [server]
   disableBrowserError = false
